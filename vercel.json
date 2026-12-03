@@ -8,28 +8,6 @@
   ],
   "redirects": [
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "business.kilili.tech"
-        }
-      ],
-      "destination": "https://kilili.tech/business",
-      "permanent": false
-    },
-    {
-      "source": "/:path+",
-      "has": [
-        {
-          "type": "host",
-          "value": "business.kilili.tech"
-        }
-      ],
-      "destination": "https://kilili.tech/:path+",
-      "permanent": false
-    },
-    {
       "source": "/pass",
       "destination": "https://pass.kilili.tech/",
       "permanent": false
