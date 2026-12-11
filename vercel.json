@@ -8,6 +8,28 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(?!www\\.)(?<name>[a-z0-9-]+)\\.kilili\\.tech$"
+        }
+      ],
+      "destination": "https://pass.kilili.tech/s/:name",
+      "permanent": false
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(?!www\\.)(?<name>[a-z0-9-]+)\\.kilili\\.tech$"
+        }
+      ],
+      "destination": "https://pass.kilili.tech/:path+",
+      "permanent": false
+    },
+    {
       "source": "/pass",
       "destination": "https://pass.kilili.tech/",
       "permanent": false
