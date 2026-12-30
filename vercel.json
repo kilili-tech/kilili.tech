@@ -48,6 +48,26 @@
       "source": "/bridge",
       "destination": "/apk/KILILI-Bridge.apk",
       "permanent": false
+    },
+    {
+      "source": "/download/windows",
+      "destination": "https://pub-4d95dddefb3c4cc6bb3500975172ea23.r2.dev/KILILI-Windows-Setup.exe",
+      "permanent": false
+    },
+    {
+      "source": "/download/linux",
+      "destination": "https://pub-4d95dddefb3c4cc6bb3500975172ea23.r2.dev/KILILI-Linux.tar.gz",
+      "permanent": false
+    },
+    {
+      "source": "/download/mac",
+      "destination": "https://pub-4d95dddefb3c4cc6bb3500975172ea23.r2.dev/KILILI-Mac.zip",
+      "permanent": false
+    },
+    {
+      "source": "/download/kilili-os",
+      "destination": "https://pub-4d95dddefb3c4cc6bb3500975172ea23.r2.dev/kilili-os.zip",
+      "permanent": false
     }
   ],
   "headers": [
